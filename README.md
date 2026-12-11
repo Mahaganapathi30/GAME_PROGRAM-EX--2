@@ -1,8 +1,8 @@
 # GAME_PROGRAM-EX--2
 
-## NAME : MOHAMED NIZAMUDDIN A
+## NAME : MAHAGANAPATHI R
 
-## REG NO : 212224040194
+## REG NO : 212225040221
 
 # Create a player movement using character, collectable, player health and score
 
